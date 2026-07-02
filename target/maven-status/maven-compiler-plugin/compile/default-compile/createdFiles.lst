@@ -1,0 +1,3 @@
+com\mycompany\taxi\services\JakartaRestConfiguration.class
+com\mycompany\taxi\services\VehicalRegServlet.class
+com\mycompany\taxi\services\resources\JakartaEE10Resource.class
